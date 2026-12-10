@@ -1,0 +1,27 @@
+[project]
+name = "revenue-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ojeh", email = "ojehdayo@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=3.1.2",
+    "pandas-stubs~=3.1.2",
+]
+
+[project.scripts]
+revenue-pipeline = "revenue_pipeline:main"
+
+[build-system]
+requires = ["uv_build>=0.13.12,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "jupyterlab>=4.6.7",
+    "pytest>=9.2.0",
+]
